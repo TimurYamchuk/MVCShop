@@ -1,0 +1,30 @@
+@{
+ViewBag.Title = "Кошик";
+}
+
+<h2>Ваш кошик</h2>
+
+<!-- Тут відображення товарів -->
+
+<table class="table">
+    <tr>
+        <th>Назва</th>
+        <th>Ціна</th>
+        <th>Кількість</th>
+    </tr>
+
+```
+@* Ваш цикл foreach для товарів *@
+```
+
+</table>
+
+<!-- Кнопка оформлення замовлення -->
+
+<button onclick="buyCartClick()" class="btn btn-primary">
+    Купити
+</button>
+
+<!-- Підключаємо JS файл -->
+
+<script src="~/js/cart.js"></script>
